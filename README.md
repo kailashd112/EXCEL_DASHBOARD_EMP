@@ -42,5 +42,5 @@ Built using Microsoft Excel, this interactive dashboard helps HR teams derive in
 ### **✍️ Developed By**
 
 
-  Vishal Pate
-📧 vprakashpate@gmail.com
+  Kailash Dake
+📧 kailash.dake.88@gmail.com
